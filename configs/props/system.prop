@@ -1,3 +1,11 @@
+# Arrow Stuff
+# Hardware Description
+ro.ext.model=220333QAG                                                                  
+ro.ext.processor=Snapdragon 680                                                         
+ro.ext.battery=5000                                                                     
+ro.ext.camera.front=5                                                                  
+ro.ext.camera.rear=50
+
 # Bluetooth
 persist.bluetooth.disableabsvol=true
 persist.sys.btstack.absvolfeature=false
