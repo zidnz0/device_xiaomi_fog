@@ -554,4 +554,4 @@ $(call inherit-product, vendor/xiaomi/fog/fog-vendor.mk)
 $(call inherit-product-if-exists, vendor/xiaomi/camera/miuicamera.mk)
 
 # Private Keys
--include vendor/lineage_priv/keys/keys.mk
+include vendor/arrow_priv/keys/keys.mk
