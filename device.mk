@@ -554,3 +554,8 @@ PRODUCT_BOOT_JARS += \
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/xiaomi/fog/fog-vendor.mk)
+
+# miuicam
+$(call inherit-product-if-exists, vendor/xiaomi/camera/miuicamera.mk)
+
+-include vendor/lineage-priv/keys/keys.mk
